@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_utvalg_kolposkopi",
+  "source_file": "Utvalg/kolposkopi.sas",
+  "source_blob_sha": "86cfa9bfa936ca7a16ee5ea644955cd2c6ce5c0a",
+  "source_commit": "ddb8000bf5aca82bf77bbe8373cf7765abe22416",
+  "tier": "real_data",
+  "notes": "kolposkopi() classifier from Utvalg/kolposkopi.sas, run verbatim. Exercises three parallel code arrays (diagnosis Hdiag/Bdiag/Tdiag, procedure NC, contract-specialist tariff Normaltariff) plus fag_skde/avtspes. 8-row mock cohort; PROC FREQ/PRINT confirm the colposcopy/biopsy pathway split and cervical-severity classification."
+}

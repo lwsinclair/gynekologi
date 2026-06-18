@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_utvalg_prolaps",
+  "source_file": "Utvalg/prolaps.sas",
+  "source_blob_sha": "0b093cb6c8f30a1edf44caeb973fd21c0e0cd387",
+  "source_commit": "ddb8000bf5aca82bf77bbe8373cf7765abe22416",
+  "tier": "real_data",
+  "notes": "Prolaps() cohort classifier macro from Utvalg/prolaps.sas, run verbatim. Caller supplies an 8-row NPR-style cohort (Hdiag/Bdiag/Tdiag diagnosis cols + NC procedure cols); PROC FREQ/PRINT confirm N81 + LEF* episodes flag Prolaps_dp."
+}

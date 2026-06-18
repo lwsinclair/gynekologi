@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_utvalg_steril",
+  "source_file": "Utvalg/steril.sas",
+  "source_blob_sha": "81a7311d8b32bbc0dac5f630612b04e15cefd91b",
+  "source_commit": "ddb8000bf5aca82bf77bbe8373cf7765abe22416",
+  "tier": "real_data",
+  "notes": "Steril() classifier from Utvalg/steril.sas, run verbatim. Detects Z37 birth, LGA* sterilisation (split by approach), MCA* caesarean, and derives sterilisation-with vs sterilisation-without caesarean. 8-row mock cohort; PROC FREQ/PRINT confirm the interaction logic and the steril_a_p -> steril_ia_p override."
+}

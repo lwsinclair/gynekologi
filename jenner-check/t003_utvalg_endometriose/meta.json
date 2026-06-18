@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_utvalg_endometriose",
+  "source_file": "Utvalg/endometriose.sas",
+  "source_blob_sha": "8d6d2b10d49bcfa6b92207f0f7ae684ed7a61d65",
+  "source_commit": "ddb8000bf5aca82bf77bbe8373cf7765abe22416",
+  "tier": "real_data",
+  "notes": "endometriose() classifier from Utvalg/endometriose.sas, run verbatim. N80 diagnosis routed to hysterectomy vs other surgery and to open/laparoscopic/vaginal access via the else-if cascade over long procedure-code IN lists. 8-row mock cohort; PROC FREQ/PRINT confirm the access split."
+}

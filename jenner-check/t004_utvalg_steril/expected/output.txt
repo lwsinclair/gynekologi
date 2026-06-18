@@ -1,0 +1,55 @@
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+Steril_p    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+                    2     25.00            2        25.00
+1                   6     75.00            8       100.00
+
+                                         Cumulative    Cumulative
+Keisersnitt    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+                       5     62.50            5        62.50
+1                      3     37.50            8       100.00
+
+                                  Cumulative    Cumulative
+fodt    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+                3     37.50            3        37.50
+1               5     62.50            8       100.00
+
+                                         Cumulative    Cumulative
+steril_ks_p    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+                       6     75.00            6        75.00
+1                      2     25.00            8       100.00
+
+                                          Cumulative    Cumulative
+steril_iks_p    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+                        4     50.00            4        50.00
+1                       4     50.00            8       100.00
+
+                                         Cumulative    Cumulative
+Steril_ia_p    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+                       4     50.00            4        50.00
+1                      4     50.00            8       100.00
+
+                                        Cumulative    Cumulative
+Steril_a_p    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+                      6     75.00            6        75.00
+1                     2     25.00            8       100.00
+
+  Obs  pasient  Hdiag1    NC1    NC2  fodt  Steril_p  Keisersnitt  steril_ks_p  steril_iks_p  Steril_ia_p  Steril_a_p
+-----  -------  ------  -----  -----  ----  --------  -----------  -----------  ------------  -----------  ----------
+    1        1  Z370    LGA11  .         1         1            .            .             1            1           .
+    2        2  Z370    LGA00  MCA10     1         1            1            1             .            .           1
+    3        3  O800    LGA21  MCA00     .         1            1            1             .            1           .
+    4        4  Z372    LGA98  .         1         1            .            .             1            1           .
+    5        5  Z370    MCA10  .         1         .            1            .             .            .           .
+    6        6  O800    LGA10  .         .         1            .            .             1            .           1
+    7        7  Z371    LGA22  MAC00     1         1            .            .             1            1           .
+    8        8  K590    .      .         .         .            .            .             .            .           .
+

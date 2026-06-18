@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_utvalg_myom",
+  "source_file": "Utvalg/myom.sas",
+  "source_blob_sha": "91e953cbe2340724779c21576cb0ffa257bfb013",
+  "source_commit": "ddb8000bf5aca82bf77bbe8373cf7765abe22416",
+  "tier": "real_data",
+  "notes": "myom() classifier from Utvalg/myom.sas, run verbatim. D25 fibroid episodes routed to myomectomy vs hysterectomy and to open/laparoscopic/vaginal access via the else-if cascade. 8-row mock cohort; PROC FREQ/PRINT confirm the routing."
+}

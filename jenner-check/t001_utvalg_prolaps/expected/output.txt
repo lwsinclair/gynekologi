@@ -1,0 +1,27 @@
+                                                   The FREQ Procedure
+
+Table of Prolaps_d by Prolaps_p
+
+Prolaps_d |         1 |      Total
+----------+-----------+-----------
+1         |         5 |          5
+----------+-----------+-----------
+Total     |         5 |          5
+
+
+                                        Cumulative    Cumulative
+Prolaps_dp    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+1                     5    100.00            5       100.00
+
+  Obs  pasient  Hdiag1    NC1  Prolaps_d  Prolaps_p  Prolaps_dp
+-----  -------  ------  -----  ---------  ---------  ----------
+    1        1  N811    LEF13          1          1           1
+    2        2  N814    LEF00          1          1           1
+    3        3  N390    LEF50          .          1           .
+    4        4  N819    .              1          .           .
+    5        5  N811    LEF96          1          1           1
+    6        6  K590    .              .          .           .
+    7        7  N812    LEF20          1          1           1
+    8        8  N819    LEF97          1          1           1
+
